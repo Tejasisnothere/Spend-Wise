@@ -7,4 +7,12 @@ tensorflow
 prophet
 setuptools
 pymongo
+neuralprophet
+mxnet
+gluonts
+orbit-ml
+plotly
+fastapi
+uvicorn
+pydantic
 -e .
