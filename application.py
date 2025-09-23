@@ -35,10 +35,10 @@ class UserRequest(BaseModel):
 
 
 
-db = client["spendwise"]
+db = client["spend"]
 
 
-collection = db["expenses"]
+
 wallet = db["wallet"]
 transactions = db["transactions"]
 wishlist = db["wishlist"]
@@ -152,8 +152,6 @@ def getExpenses(request: UserRequest):
 
 
 
-if __name__=="__main__":
-    app.run(host="0.0.0.0")
 
 
 

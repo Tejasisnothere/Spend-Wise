@@ -1,0 +1,4 @@
+,name,date,amt,category,status,dueDate
+0,Salary Credit,2025-09-01,50000.0,Income,Completed,
+1,Amazon Purchase,2025-09-10,1200.0,Shopping,Completed,
+2,Electricity Bill,2025-09-05,3500.0,Utility,Pending,2025-09-15
