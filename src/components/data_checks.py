@@ -7,7 +7,7 @@ import os
 import sys
 import calendar 
 
-class dataPipeline:
+class dataChecks:
     def __init__(self):
         self.transdf = None
         self.waldf =  None
@@ -56,11 +56,13 @@ class dataPipeline:
             self.waldf = pd.read_csv("../../data/raw/wallet.csv")
             self.wishdf = pd.read_csv("../../data/raw/wishlist.csv")
 
-            return
+            
 
         except Exception as e:
 
             raise CustomException(e,sys)
+
+            
         
     def calcDateDiff(self,dt):
         days = self.today.date() - dt.date()
